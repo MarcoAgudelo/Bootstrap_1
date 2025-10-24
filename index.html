@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href='https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Once Caldas</title>
+</head>
+<body>
+    <nav>
+        <div class="logo">Once Caldas</div>
+        <div class="menu">
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#contacto">Contacto</a>
+        </div>
+    </nav>
+
+    <div class='container mt-4'>
+        <div class='row'>
+            <div class='col-md-4'> 
+                <div class="card">
+                    <img class="card-img-top" src="Imagenes/JUKY6HYKJFHRBM3QQ5WUXF4XMI.avif" alt="Dayro Moreno">
+                </div>
+            </div>
+            <div class='col-md-4'>
+                <div class="card">
+                    <img class="card-img-top" src="Imagenes/once-1695750431752.jpg" alt="Libertadores">
+                </div>
+            </div>
+            <div class='col-md-4'>
+                <div class="card">
+                    <img class="card-img-top" src="Imagenes/Once-Caldas-bajas-red.jpg" alt="Los malos">
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <h2 class="text-center text-primary mb-4"> Opinión sobre el Once Caldas</h2>
+        <form id="formOnceCaldas">
+            <div class="mb-3">
+                <label for="nombre" class="form-label">Nombre</label>
+                <input type="text" id="nombre" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label for="correo" class="form-label">Correo</label>
+                <input type="email" id="correo" class="form-control" required>
+            </div>
+            <div class="mb-3">
+                <label for="opinion" class="form-label">¿Qué opinas del Once Caldas?</label>
+                <textarea id="opinion" class="form-control" rows="3" required></textarea>
+            </div>
+
+            <button id="formOnce">Enviar</button>
+
+        </form>
+    </div>
+
+    <br>
+    <br>
+
+    <div id="carouselExampleControls" class="carousel slide" data-ride="carousel">
+        <h2 class="text-center mb-4 text-primary">⚽ Carrusel del Once Caldas ⚽</h2>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img class="d-block w-100" src="Imagenes/JUKY6HYKJFHRBM3QQ5WUXF4XMI.avif" alt="First slide">
+            </div>
+            <div class="carousel-item">
+                <img class="d-block w-100" src="Imagenes/once-1695750431752.jpg" alt="Second slide">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleControls" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+    
+</body>
+</html>

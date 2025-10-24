@@ -1,0 +1,52 @@
+body {
+  background-color: #f5faff;
+  font-family: Arial, sans-serif;
+}
+nav {
+      background-color: #333;      /* Color oscuro */
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+    }
+
+    /* Logo o título */
+    .logo {
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+
+    /* Enlaces del menú */
+    .menu a {
+      color: white;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    .menu a:hover {
+      text-decoration: underline;
+    }
+
+    .card{
+        width: 100%;
+    }
+    .container mt-5{
+  max-width: 400px;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+  font-weight: bold;
+}
+
+#formOnce {
+  background-color: black;
+  color: white;
+  border: none;
+  text-align: center;
+}
+
